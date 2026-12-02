@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Neon community plugin icon">
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="#0B1220" stroke="#00E599" stroke-width="4"/>
+  <path d="M36 92V44c0-4.418 3.582-8 8-8h40c4.418 0 8 3.582 8 8v34c0 4.418-3.582 8-8 8H72l-18-24v30H36Z" fill="#00E599"/>
+  <path d="M54 62l18 24h8V48H54v14Z" fill="#0B1220"/>
+</svg>
