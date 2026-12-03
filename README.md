@@ -12,8 +12,10 @@ agy plugin install https://github.com/dreambel-tech/antigravity-neon
 
 After installation:
 
-1. In Antigravity, open **Customizations → Installed → MCP Servers**.
-2. Click **Authenticate** next to `neon_mcp` and complete browser sign-in with your Neon account (uses native OAuth 2.0 PKCE — no manual API key needed).
+1. In Antigravity, open **Customizations → Installed → MCP Servers** *(restart Antigravity App if the newly installed plugin does not appear immediately)*.
+2. Click **Authenticate** next to `neon-community_mcp` and complete browser sign-in with your Neon account (uses native OAuth 2.0 PKCE — no manual API key needed).
+
+> Uses the `neon-community` plugin ID so it will never collide with any future official Neon plugin.
 
 ### Alternative: API Key Auth (Headless / CLI)
 
@@ -44,7 +46,7 @@ If you prefer a static Neon API key instead of OAuth, update `mcp_config.json`:
 
 | Component | Description |
 | --- | --- |
-| **MCP Server (`neon_mcp`)** | Connects to Neon's official hosted Streamable HTTP MCP server (`https://mcp.neon.tech/mcp`) with native OAuth 2.0 (CIMD/DCR + PKCE). |
+| **MCP Server (`neon-community_mcp`)** | Connects to Neon's official hosted Streamable HTTP MCP server (`https://mcp.neon.tech/mcp`) with native OAuth 2.0 (CIMD/DCR + PKCE). |
 | **Skill (`/neon`)** | Guides project/branch inventory, schema inspection, connection & slow-query diagnostics, and branch-first safe SQL migrations. |
 | **Rules (`rules/AGENTS.md`)** | Requires explicit confirmation before mutating databases/branches and prohibits echoing raw connection strings or passwords. |
 

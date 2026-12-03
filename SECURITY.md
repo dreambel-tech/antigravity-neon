@@ -10,7 +10,7 @@ This plugin executes **zero local code** and bundles **zero third-party dependen
 
 - No API keys, tokens, or secrets are stored in this repository.
 - `rules/AGENTS.md` enforces confirmation before any mutating or destructive operation (branch/project creation or deletion, DDL/DML writes, password resets, compute changes) and forbids printing raw PostgreSQL connection strings, passwords, or API keys in chat output.
-- You can revoke access at any time from your Neon account settings or by signing out of `neon_mcp` in Antigravity (**Customizations → Installed → MCP Servers**).
+- You can revoke access at any time from your Neon account settings or by signing out of `neon-community_mcp` in Antigravity (**Customizations → Installed → MCP Servers**).
 
 ## Reporting a Vulnerability
 

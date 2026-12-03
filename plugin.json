@@ -1,8 +1,8 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
-  "name": "neon",
-  "displayName": "Neon",
-  "version": "1.0.0",
+  "name": "neon-community",
+  "displayName": "Neon (Community)",
+  "version": "1.0.1",
   "description": "Community plugin for Neon.tech: inspect serverless Postgres projects, branches, compute endpoints, schemas, slow queries, and safe SQL migrations.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

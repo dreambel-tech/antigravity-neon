@@ -9,7 +9,7 @@ description: >-
 
 # Neon Serverless Postgres
 
-Use the bundled **`neon_mcp`** server (`https://mcp.neon.tech/mcp`, authenticated via OAuth 2.0) to inspect and manage Neon resources.
+Use the bundled **`neon-community_mcp`** server (`https://mcp.neon.tech/mcp`, authenticated via OAuth 2.0) to inspect and manage Neon resources.
 
 ## Workflows
 
@@ -29,4 +29,4 @@ Use the bundled **`neon_mcp`** server (`https://mcp.neon.tech/mcp`, authenticate
 
 ## Safety & Troubleshooting
 - **Confirm before mutating**: Always state the target `projectId`, `branchId`, and database name and ask for confirmation before creating/deleting projects or branches, running write/DDL SQL, rotating passwords, or modifying endpoints.
-- **OAuth sign-in**: If `neon_mcp` reports unauthorized, direct the user to **Customizations → Installed → MCP Servers** and click **Authenticate** next to `neon_mcp` to sign in to Neon in the browser.
+- **OAuth sign-in**: If `neon-community_mcp` reports unauthorized, direct the user to **Customizations → Installed → MCP Servers** and click **Authenticate** next to `neon-community_mcp` to sign in to Neon in the browser.
